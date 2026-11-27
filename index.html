@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept websites · Designed by AG</title>
+<meta name="description" content="Concept websites designed and built by AG: a local plumbing company and a raw bar and kitchen.">
+<meta name="theme-color" content="#14181d">
+<style>
+  :root { --bg: #14181d; --card: #1b2027; --ink: #eef0f3; --muted: #a8b0bb; --line: #2d343d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; display: grid; place-items: center; padding: 48px 16px; }
+  main { width: min(880px, 100%); }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 12px; }
+  p.lede { color: var(--muted); margin: 0 0 36px; max-width: 52ch; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: transform .3s cubic-bezier(.16,1,.3,1), border-color .3s; }
+  a.card:hover { transform: translateY(-3px); border-color: #4b5562; }
+  a.card:focus-visible { outline: 2px solid #8fb4ff; outline-offset: 3px; }
+  a.card img { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; }
+  .body { padding: 18px 20px 20px; }
+  h2 { font-size: 1.15rem; margin: 0 0 4px; }
+  .body p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { margin-top: 36px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Concept websites</h1>
+  <p class="lede">Two sample sites designed and built by AG. The businesses are fictional; the sites are fully working.</p>
+  <ul>
+    <li><a class="card" href="copperline/"><img src="copperline/og.jpg" alt="Copperline Plumbing homepage with a copper pipe illustration" width="1200" height="630"><div class="body"><h2>Copperline Plumbing &amp; Heating</h2><p>Local trades landing page with an upfront price checker.</p></div></a></li>
+    <li><a class="card" href="tidewater/"><img src="tidewater/og.jpg" alt="Tidewater Oyster Bar homepage with a large headline" width="1200" height="630"><div class="body"><h2>Tidewater Oyster Bar</h2><p>Restaurant site with a build-a-dozen oyster tray.</p></div></a></li>
+  </ul>
+  <footer>Concept projects, not real businesses · Designed by AG</footer>
+</main>
+</body>
+</html>
